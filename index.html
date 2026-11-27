@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Quiz App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="quiz-container">
+        <!-- Category Selection Screen -->
+        <div id="start-screen">
+            <h1>Mega Quiz Challenge</h1>
+            <p>Apni pasandida category chunein aur naye questions khelein:</p>
+            
+            <select id="category-select" class="select-box">
+                <option value="18">Computers & Tech</option>
+                <option value="9">General Knowledge</option>
+                <option value="17">Science & Nature</option>
+                <option value="21">Sports</option>
+                <option value="23">History</option>
+            </select>
+
+            <button id="start-btn" class="next-btn">Start Quiz </button>
+        </div>
+
+        <!-- Quiz Screen -->
+        <div id="quiz-screen" class="hide">
+            <div class="quiz-header">
+                <span id="question-number">Q 1/5</span>
+                <span id="timer" class="timer-badge">15s</span>
+                <span id="score-display">Score: 0</span>
+            </div>
+            
+            <div class="progress-bar">
+                <div class="progress-fill" id="progress-fill"></div>
+            </div>
+
+            <h2 id="question-text">Loading new questions...</h2>
+            
+            <div id="answer-buttons" class="btn-grid"></div>
+
+            <button id="next-btn" class="next-btn hide">Next Question ➔</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
